@@ -1,0 +1,25 @@
+# Study / rough notes (not for publishing)
+note
+note.*
+notes
+notes.*
+*.draft.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
